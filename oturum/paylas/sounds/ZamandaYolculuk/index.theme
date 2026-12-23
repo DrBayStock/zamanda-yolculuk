@@ -1,0 +1,7 @@
+[Sound Theme]
+Name=Zamanda Yolculuk
+Inherits=freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo
