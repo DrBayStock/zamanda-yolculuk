@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Disk ve bellek biçimlendirme (UDisks2 üzerinden).
 
 Takılan belleklerle birlikte bilgisayardaki boşta duran bölümler de biçimlendirilebilir.

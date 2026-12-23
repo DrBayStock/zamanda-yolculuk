@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Uçbirim: gerçek kabuk. Her pencere kendi sanal uçbirimini (pty) alır."""
 import fcntl
 import os

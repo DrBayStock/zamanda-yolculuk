@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Masaüstü klasöründeki kısayollar, dosyalar ve klasörler (KDE ya da Cinnamon'da
 masaüstünde görünenlerin aynısı). Yalnız okur; dosyaları taşımaz, silmez."""
 import os

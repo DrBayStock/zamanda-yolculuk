@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Zamanda Yolculuk (Time Travel): Windows 3.1 havasında masaüstü.
 
 Olduğu gibi çalıştırılırsa şimdiki masaüstünde normal bir pencere olur. --oturum ile

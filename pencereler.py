@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Açık pencereleri izler ve yönetir (wlr-foreign-toplevel-management).
 
 labwc gibi pencere yöneticilerinde çalışır; KDE ve GNOME bu dili konuşmaz, orada

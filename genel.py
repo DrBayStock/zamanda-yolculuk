@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Zorla kapatma, resim önizlemesi, ağ sürücüleri, kullanıcı hesapları ve sürüm paketi."""
 import base64
 import json

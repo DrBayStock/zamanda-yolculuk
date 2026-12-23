@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Linux'un paket yöneticisi: dnf (Fedora), apt (Debian, Ubuntu, Mint), pacman (Arch, Manjaro),
 zypper (openSUSE). Bakmak yetki istemez; değiştiren komutlar burada yalnız yazılır, çalıştırılmaz."""
 import re

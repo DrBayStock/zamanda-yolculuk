@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Bilgisayarda kurulu programları (.desktop dosyaları) bulur ve klasörlere ayırır.
 
 Yalnız okur, hiçbir şeyi değiştirmez. Dışarıdan bir kütüphane gerekmez.

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 # Zamanda Yolculuk kurulumu.
 #   bash kur.sh          eksik paketleri ve programı kurar, uygulama menüsüne ve giriş ekranına ekler
 #   bash kur.sh kaldir   programı siler (ayarların durur)

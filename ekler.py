@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Açılış listesi, tuş göstergesi ve grup pencerelerinin yerini bulma."""
 import hashlib
 import json

@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Ekranın en üst katmanına küçük bir resim koyar (wlr-layer-shell).
 
 Hiçbir pencereye bağlı değildir: tam ekran uygulamaların da üstünde durur, klavyeyi ve tıklamayı almaz.

@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Dil: yazılar kodda Türkçe durur, gösterilirken çevrilir. Sözlükler arayuz/dil/*.js (sayfayla ortak).
 
 Seçim Denetim Masası, Dil'den yapılır; "oto" ise bilgisayarın dili kullanılır.

@@ -1,4 +1,5 @@
 #!/usr/bin/python3
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Tepsi (StatusNotifier): kapatınca arkada bekleyen programların simgelerini toplar.
 
 zaman.py ayrı bir süreç olarak çalıştırır; satır satır JSON konuşurlar.

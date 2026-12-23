@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Dosya Yöneticisi'nin gerçek dosya işlemleri.
 
 Kurallar: kalıcı silme yoktur, silinen her şey çöp kutusuna gider. Aynı adda bir şey varsa

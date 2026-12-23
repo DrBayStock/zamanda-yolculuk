@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Günlük işler (1.0): mikrofon, Bluetooth eşleştirme, gizli Wi-Fi, birlikte aç, bilgisayarda arama, makro ve ekran klavyesi tuşları."""
 import json
 import os

@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Güncellemeler: sistem paketleri (paket.py) ve Flatpak.
 
 Bakmak yetki istemez. Kurulum, sistemin kendi parola penceresiyle ayrı bir sistem

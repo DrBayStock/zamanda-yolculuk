@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """Ses, Wi-Fi, Bluetooth, pil, parlaklık, güç modu ve kapatma. Linux'un kendi
 araçlarını çağırır (wpctl, pactl, nmcli, bluetoothctl, busctl, systemctl)."""
 import json

@@ -1,3 +1,4 @@
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 """0.9 ile gelenler: ağ (uçak modu, VPN, paylaşma), tarih, fare, varsayılan programlar,
 program kaldırma, ekran görüntüsü ve videosu, ses çevirme, döviz kurları, radyo listesi."""
 import base64

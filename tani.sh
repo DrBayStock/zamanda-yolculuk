@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Lisans: GPL-3.0 (LICENSE dosyasına bak)
 # Tanı: yalnız okur, sonucu ~/.local/share/zamanda-yolculuk/tani.txt dosyasına yazar. İnternete bir şey göndermez.
 #   bash tani.sh
 cd "$(dirname "$(readlink -f "$0")")"
