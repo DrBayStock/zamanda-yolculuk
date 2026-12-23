@@ -81,8 +81,8 @@ KDE ve GNOME ayarlarına dokunmaz.
 
 ## Kurmak ve güncellemek
 
-    git clone https://github.com/DrBayStock/zamanda-yolculuk
-    cd zamanda-yolculuk
+    git clone https://github.com/DrBayStock/zamanda-yolculuk-time-travel
+    cd zamanda-yolculuk-time-travel
     bash kur.sh
 
 Parolanı sorar. Bitince oturumu kapat ve giriş ekranındaki listeden "Zamanda Yolculuk"u seç.

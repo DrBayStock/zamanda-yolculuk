@@ -81,8 +81,8 @@ It does not touch your KDE or GNOME settings.
 
 ## Install and update
 
-    git clone https://github.com/DrBayStock/zamanda-yolculuk
-    cd zamanda-yolculuk
+    git clone https://github.com/DrBayStock/zamanda-yolculuk-time-travel
+    cd zamanda-yolculuk-time-travel
     bash kur.sh
 
 The script installs missing packages, copies the program to `/opt/zamanda-yolculuk` and adds the session to the
