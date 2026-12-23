@@ -1,0 +1,40 @@
+# labwc açılınca çalışır
+dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP \
+    KDE_SESSION_VERSION XDG_SESSION_TYPE XDG_DATA_DIRS XDG_MENU_PREFIX QT_QPA_PLATFORMTHEME 2>/dev/null
+
+# "grafik oturumu açık" işareti: ekran paylaşma ve dosya seçme (portal) bunsuz başlamaz
+b="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/systemd/user"
+mkdir -p "$b" && cat > "$b/zamanda-oturum.target" <<SON
+[Unit]
+Description=Zamanda Yolculuk oturumu
+BindsTo=graphical-session.target
+Wants=graphical-session-pre.target
+After=graphical-session-pre.target
+SON
+(systemctl --user stop xdg-desktop-portal.service xdg-desktop-portal-wlr.service 2>/dev/null
+ systemctl --user daemon-reload && systemctl --user start zamanda-oturum.target) &
+
+# önce Windows 95'teki gibi kullanıcı adı ve şifre penceresi, şifre yazılınca masaüstü
+(bash "$ZAMAN_YOL/oturum/kilitle.sh" giris; exec bash "$ZAMAN_YOL/oturum/masaustu.sh") &
+
+# girişte yazılan parolayla cüzdanı da aç (KDE'nin yaptığının aynısı)
+if [ -n "${PAM_KWALLET5_LOGIN:-}" ]; then
+    for p in /usr/libexec/pam_kwallet_init /usr/lib/pam_kwallet_init /usr/lib/*-linux-gnu/libexec/pam_kwallet_init; do
+        [ -x "$p" ] && { "$p" & break; }
+    done
+fi
+
+# her yeni sürümde bir kez: oturumun sağlık notu ayar klasörüne (internete gitmez)
+(sleep 25; bash "$ZAMAN_YOL/tani.sh" kendi) &
+
+# parola isteyen programlar için onay penceresi
+# sesi KDE'de seçili ses temasından değil bizimkinden gelsin: yalnız bu pencereye küçük bir ayar
+# klasörü verilir, geri kalan her şeyi (renk, yazı) yine kullanıcının kendi ayarından okur
+ayar="${XDG_CONFIG_HOME:-$HOME/.config}"
+onay="${XDG_DATA_HOME:-$HOME/.local/share}/zamanda-yolculuk/onay"
+mkdir -p "$onay" && printf '[Sounds]\nTheme=ZamandaYolculuk\nEnable=true\n' > "$onay/kdeglobals"
+for k in Kvantum fontconfig; do [ -e "$ayar/$k" ] && ln -sfn "$ayar/$k" "$onay/$k"; done
+p=$(bash "$ZAMAN_YOL/oturum/onay-bul.sh") &&
+    XDG_CONFIG_HOME="$onay" XDG_CONFIG_DIRS="$ayar:${XDG_CONFIG_DIRS:-/etc/xdg}" "$p" &
+
+# kilit, uyku ve ekran kapanması masaüstünden yönetilir (sistem.py, bekleme)

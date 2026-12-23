@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openbox_menu>
+  <menu id="client-menu" label="">
+    <item label="Geri yükle / Ekranı kapla"><action name="ToggleMaximize"/></item>
+    <item label="Küçült"><action name="Iconify"/></item>
+    <item label="Hep üstte"><action name="ToggleAlwaysOnTop"/></item>
+    <separator/>
+    <item label="Kapat"><action name="Close"/></item>
+  </menu>
+  <menu id="root-menu" label="">
+    <item label="Uçbirim"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Ucbirim"/></item>
+    <item label="Arka Plan İşlemleri"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Islemler"/></item>
+    <item label="Öndeki programı zorla kapat"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Zorla"/></item>
+    <item label="Masaüstünü yeniden aç"><action name="Execute" command="sh -c 'pkill -u $(id -u) -f zaman.py.--oturum || bash &quot;$ZAMAN_YOL/oturum/masaustu.sh&quot;'"/></item>
+    <separator/>
+    <item label="Oturumu kapat"><action name="Exit"/></item>
+  </menu>
+</openbox_menu>

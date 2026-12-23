@@ -1,0 +1,99 @@
+<?xml version="1.0"?>
+<labwc_config>
+  <core>
+    <decoration>server</decoration>
+    <gap>0</gap>
+  </core>
+  <placement><policy>automatic</policy></placement>
+  <theme>
+    <name>ZamandaYolculuk</name>
+    <cornerRadius>0</cornerRadius>
+    <titlebar><layout>menu:iconify,max</layout><showTitle>yes</showTitle></titlebar>
+    <font place="ActiveWindow"><name>Zaman Baslik, Sans</name><size>13</size><weight>bold</weight></font>
+    <font place="InactiveWindow"><name>Zaman Baslik, Sans</name><size>13</size><weight>bold</weight></font>
+    <font place="MenuHeader"><name>Zaman Yazi, Sans</name><size>11</size><weight>normal</weight></font>
+    <font place="MenuItem"><name>Zaman Yazi, Sans</name><size>11</size><weight>normal</weight></font>
+    <font place="OnScreenDisplay"><name>Zaman Yazi, Sans</name><size>11</size><weight>normal</weight></font>
+  </theme>
+  <!--FARE-->
+  <focus><followMouse>no</followMouse><raiseOnFocus>no</raiseOnFocus></focus>
+  <keyboard>
+    <default/>
+    <keybind key="W-C-F12"><action name="ShowMenu" menu="client-menu" atCursor="no"/></keybind>
+    <keybind key="A-F4"><action name="Close"/></keybind>
+    <!-- masaüstünü göster / pencereleri geri getir -->
+    <keybind key="W-d"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Goster"/></keybind>
+    <keybind key="Super_L" onRelease="yes"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Goster"/></keybind>
+    <keybind key="W-e"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Dosyalar"/></keybind>
+    <keybind key="C-A-t"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Ucbirim"/></keybind>
+    <keybind key="A-F2"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Calistir"/></keybind>
+    <keybind key="W-r"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Calistir"/></keybind>
+    <keybind key="W-v"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Pano"/></keybind>
+    <keybind key="XF86AudioPlay"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Medya cal"/></keybind>
+    <keybind key="XF86AudioPause"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Medya cal"/></keybind>
+    <keybind key="XF86AudioStop"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Medya dur"/></keybind>
+    <keybind key="XF86AudioNext"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Medya sonraki"/></keybind>
+    <keybind key="XF86AudioPrev"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Medya onceki"/></keybind>
+    <keybind key="C-A-Delete"><action name="ShowMenu" menu="root-menu"/></keybind>
+    <keybind key="Print"><action name="Execute" command="sh -c 'bash &quot;$ZAMAN_YOL/oturum/ekran-goruntusu.sh&quot;'"/></keybind>
+    <keybind key="S-Print"><action name="Execute" command="sh -c 'bash &quot;$ZAMAN_YOL/oturum/ekran-goruntusu.sh&quot; alan'"/></keybind>
+    <keybind key="W-S-Print"><action name="Execute" command="sh -c 'bash &quot;$ZAMAN_YOL/oturum/ekran-video.sh&quot; dur'"/></keybind>
+    <!-- pencereyi kenara yasla, masaüstü değiştir -->
+    <keybind key="W-Left"><action name="SnapToEdge" direction="left"/></keybind>
+    <keybind key="W-Right"><action name="SnapToEdge" direction="right"/></keybind>
+    <keybind key="W-Up"><action name="ToggleMaximize"/></keybind>
+    <keybind key="W-Down"><action name="Iconify"/></keybind>
+    <keybind key="W-1"><action name="GoToDesktop" to="1" wrap="no"/></keybind>
+    <keybind key="W-S-1"><action name="SendToDesktop" to="1" follow="no" wrap="no"/></keybind>
+    <keybind key="W-2"><action name="GoToDesktop" to="2" wrap="no"/></keybind>
+    <keybind key="W-S-2"><action name="SendToDesktop" to="2" follow="no" wrap="no"/></keybind>
+    <keybind key="W-3"><action name="GoToDesktop" to="3" wrap="no"/></keybind>
+    <keybind key="W-S-3"><action name="SendToDesktop" to="3" follow="no" wrap="no"/></keybind>
+    <keybind key="W-4"><action name="GoToDesktop" to="4" wrap="no"/></keybind>
+    <keybind key="W-S-4"><action name="SendToDesktop" to="4" follow="no" wrap="no"/></keybind>
+    <!--MAKRO-->
+    <!-- büyüteç -->
+    <keybind key="W-z"><action name="ToggleMagnify"/></keybind>
+    <keybind key="W-A-Up"><action name="ZoomIn"/></keybind>
+    <keybind key="W-A-Down"><action name="ZoomOut"/></keybind>
+    <keybind key="W-k"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Klavye"/></keybind>
+    <keybind key="W-f"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Ara"/></keybind>
+    <keybind key="XF86AudioRaiseVolume"><action name="Execute" command="sh -c 'gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Tus ses+ || wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+'"/></keybind>
+    <keybind key="XF86AudioLowerVolume"><action name="Execute" command="sh -c 'gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Tus ses- || wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-'"/></keybind>
+    <keybind key="XF86AudioMute"><action name="Execute" command="sh -c 'gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Tus sessiz || wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle'"/></keybind>
+    <keybind key="XF86AudioMicMute"><action name="Execute" command="sh -c 'gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Tus mik || wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle'"/></keybind>
+    <keybind key="XF86MonBrightnessUp"><action name="Execute" command="sh -c 'gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Tus isik+ || python3 &quot;$ZAMAN_YOL/oturum/isik.py&quot; +10'"/></keybind>
+    <keybind key="XF86MonBrightnessDown"><action name="Execute" command="sh -c 'gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Tus isik- || python3 &quot;$ZAMAN_YOL/oturum/isik.py&quot; -10'"/></keybind>
+    <!-- bilgisayarın güç düğmesi -->
+    <keybind key="XF86PowerOff"><action name="Execute" command="gdbus call --session -d tr.zamanda.Masaustu -o / -m tr.zamanda.Masaustu.Guc"/></keybind>
+  </keyboard>
+  <mouse>
+    <default/>
+    <!-- 3.1'deki gibi: sol üstteki kutuya çift tıklayınca pencere kapanır -->
+    <doubleClickTime>350</doubleClickTime>
+    <context name="WindowMenu">
+      <mousebind button="Left" action="Click"><action name="Execute" command="sh -c 'sh &quot;$ZAMAN_YOL/oturum/kutu.sh&quot;'"/></mousebind>
+      <mousebind button="Left" action="DoubleClick"><action name="Execute" command="sh -c 'sh &quot;$ZAMAN_YOL/oturum/kutu.sh&quot; cift'"/><action name="Close"/></mousebind>
+    </context>
+  </mouse>
+  <windowRules>
+    <!-- masaüstünün kendisi: her zaman en altta, çerçevesiz -->
+    <windowRule identifier="zamanda-yolculuk" title="Zamanda Yolculuk (Time Travel)*" serverDecoration="no" skipTaskbar="yes" skipWindowSwitcher="yes" fixedPosition="yes">
+      <action name="ToggleAlwaysOnBottom"/>
+      <action name="ToggleOmnipresent"/>
+      <action name="Maximize"/>
+    </windowRule>
+    <!-- soru ve uyarı kutuları: ortada ve en önde -->
+    <windowRule identifier="zamanda-yolculuk" title="*⁡"><action name="AutoPlace" policy="center"/><action name="ToggleAlwaysOnTop"/></windowRule>
+    <windowRule identifier="zamanda-yolculuk" title="Ekran Koruyucu" serverDecoration="no" skipTaskbar="yes" skipWindowSwitcher="yes"><action name="ToggleAlwaysOnTop"/></windowRule>
+    <!--YER-->
+    <!-- ikinci ekranın masaüstü ve ekran klavyesi -->
+    <windowRule identifier="zamanda-yolculuk" title="Zamanda Yolculuk, ekran *" serverDecoration="no" skipTaskbar="yes" skipWindowSwitcher="yes" fixedPosition="yes">
+      <action name="ToggleAlwaysOnBottom"/>
+      <action name="ToggleOmnipresent"/>
+    </windowRule>
+    <windowRule identifier="zamanda-yolculuk" title="Ekran Klavyesi"><action name="ToggleAlwaysOnTop"/></windowRule>
+  </windowRules>
+  <magnifier><width>-1</width><height>-1</height><initScale>1.6</initScale><increment>0.2</increment></magnifier>
+  <!--LIBINPUT-->
+</labwc_config>
