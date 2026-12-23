@@ -13,7 +13,7 @@ A brand-new desktop for Linux in the style of Windows 3.1, built from scratch.
 **English** · [Türkçe](OKUBENI.md)
 
 ![License](https://img.shields.io/badge/license-GPL--3.0-000080)
-![Status](https://img.shields.io/badge/status-beta%201.5-008080)
+![Version](https://img.shields.io/badge/version-1.5-008080)
 ![Tested on](https://img.shields.io/badge/tested%20on-Fedora%2045-808080)
 
 ![Time Travel with programs open](resim/programlar-en.png)
@@ -69,8 +69,8 @@ Turkish and English are complete. The others are partly translated and the rest 
 
 ---
 
-> **This is a beta.** It was tested only on **Fedora 45**, on a single laptop. It may work on other distributions,
-> but that is untested. Back up your files first and keep your current desktop (KDE, GNOME…) installed.
+> Tested only on **Fedora 45**. It may work on other distributions, but that is untested. Back up your files before
+> installing and keep your current desktop (KDE, GNOME…).
 
 It is a desktop, not an operating system: it installs on top of your Linux and can be removed again. Run it in two ways:
 

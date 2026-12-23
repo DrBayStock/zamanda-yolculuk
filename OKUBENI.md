@@ -13,7 +13,7 @@ Linux için Windows 3.1 havasında, sıfırdan yapılmış yeni bir masaüstü.
 [English](README.md) · **Türkçe**
 
 ![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-000080)
-![Durum](https://img.shields.io/badge/durum-beta%201.5-008080)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.5-008080)
 ![Denendi](https://img.shields.io/badge/denendi-Fedora%2045-808080)
 
 ![Programlar açıkken Zamanda Yolculuk](resim/programlar-tr.png)
@@ -69,8 +69,8 @@ Türkçe ve İngilizce tamdır. Ötekiler kısmen çevrildi, kalan yazılar İng
 
 ---
 
-> **Bu bir deneme sürümüdür (beta).** Yalnız **Fedora 45**'te, tek bir dizüstü bilgisayarda denendi. Başka Linux'larda
-> çalışabilir ama denenmedi. Önce yedeğinizi alın, eski masaüstünüzü (KDE, GNOME…) silmeyin.
+> Yalnız **Fedora 45**'te test edildi. Başka Linux'larda çalışabilir ama denenmedi. Kurmadan önce yedeğinizi alın,
+> eski masaüstünüzü (KDE, GNOME…) silmeyin.
 
 İşletim sistemi değil, bir masaüstüdür: Linux'unuzun üstüne kurulur, isterseniz kaldırılır. İki türlü açılır:
 
