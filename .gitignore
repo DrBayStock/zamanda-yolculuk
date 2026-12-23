@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+_to_delete/
+.yeni-surum/
+tani.txt
+tani.png
+*.log
+*.tgz
+.Trash*/
