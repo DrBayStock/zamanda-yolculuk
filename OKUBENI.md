@@ -13,7 +13,7 @@ Linux için Windows 3.1 havasında, sıfırdan yapılmış yeni bir masaüstü.
 [English](README.md) · **Türkçe**
 
 ![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-000080)
-![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.5-008080)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.6-008080)
 ![Denendi](https://img.shields.io/badge/denendi-Fedora%2045-808080)
 
 ![Programlar açıkken Zamanda Yolculuk](resim/programlar-tr.png)
@@ -65,7 +65,9 @@ Her programa başka bir renk de verebilirsiniz.
 
 ## 71 dil
 
-Türkçe ve İngilizce tamdır. Ötekiler kısmen çevrildi, kalan yazılar İngilizce görünür. Yardım ederseniz seviniriz.
+**16 dilde tam:** Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, İtalyanca, Felemenkçe, Lehçe, Rusça, Ukraynaca, Azerbaycan Türkçesi, Arapça, Çince, Japonca ve Korece.
+
+Öteki 55 dil kısmen çevrildi, kalan yazılar İngilizce görünür. Çevirileri henüz o dili ana dili olarak konuşan biri kontrol etmedi, düzeltme gönderirseniz seviniriz.
 
 ---
 
@@ -97,9 +99,8 @@ Denersen sonucu "Issues" bölümüne yaz. Başkasına paket vermek için: Günce
 
 ## Dil
 
-İlk açılışta bilgisayarın dilini alır. Değiştirmek için: Denetim Masası, Dil. Türkçe ve İngilizce tamdır.
-Almanca'dan Japonca'ya, Arapça'dan Hintçe'ye 69 dilde menüler, program adları ve sık görülen yazılar
-çevrilidir, kalanı İngilizce görünür. Eksikleri tamamlamak için `arayuz/dil/` içindeki dosyaya satır eklemek yeter:
+İlk açılışta bilgisayarın dilini alır. Değiştirmek için: Denetim Masası, Dil. 16 dil tamdır (liste yukarıda).
+Öteki 55 dilde menüler, program adları ve sık görülen yazılar çevrilidir, kalanı İngilizce görünür. Eksikleri tamamlamak için `arayuz/dil/` içindeki dosyaya satır eklemek yeter:
 solda Türkçesi, sağda çevirisi durur.
 
 ## Tuşlar (kendi oturumunda)

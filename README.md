@@ -13,7 +13,7 @@ A brand-new desktop for Linux in the style of Windows 3.1, built from scratch.
 **English** · [Türkçe](OKUBENI.md)
 
 ![License](https://img.shields.io/badge/license-GPL--3.0-000080)
-![Version](https://img.shields.io/badge/version-1.5-008080)
+![Version](https://img.shields.io/badge/version-1.6-008080)
 ![Tested on](https://img.shields.io/badge/tested%20on-Fedora%2045-808080)
 
 ![Time Travel with programs open](resim/programlar-en.png)
@@ -65,7 +65,9 @@ You can even give every program a different one.
 
 ## 71 languages
 
-Turkish and English are complete. The others are partly translated and the rest appears in English. Help is welcome.
+**Complete in 16 languages:** Turkish, English, German, French, Spanish, Portuguese, Italian, Dutch, Polish, Russian, Ukrainian, Azerbaijani, Arabic, Chinese, Japanese and Korean.
+
+The other 55 are partly translated and the rest appears in English. Native speakers have not checked the translations yet, so corrections are welcome.
 
 ---
 
