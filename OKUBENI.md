@@ -13,7 +13,7 @@ Linux için Windows 3.1 havasında, sıfırdan yapılmış yeni bir masaüstü.
 [English](README.md) · **Türkçe**
 
 ![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-000080)
-![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.15-008080)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.16-008080)
 ![Denendi](https://img.shields.io/badge/denendi-Fedora%2045-808080)
 
 ![Programlar açıkken Zamanda Yolculuk](resim/programlar-tr.png)
@@ -65,9 +65,9 @@ Her programa başka bir renk de verebilirsiniz.
 
 ## 71 dil
 
-**68 dilde tam:** Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, İtalyanca, Felemenkçe, Lehçe, Rusça, Ukraynaca, Azerbaycan Türkçesi, İsveççe, Norveççe, Danca, Fince, Estonca, Çekçe, Slovakça, Macarca, Romence, Hırvatça, Boşnakça, Sırpça, Slovence, Makedonca, Bulgarca, Yunanca, Litvanca, Letonca, Katalanca, Galiçyaca, Afrikanca, Özbekçe, Kazakça, Kırgızca, Farsça, İbranice, Belarusça, İzlandaca, Baskça, Galce, İrlandaca, Svahili, Hintçe, Urduca, Marathi, Nepalce, Gürcüce, Ermenice, Moğolca, Bengalce, Guceratça, Pencapça, Tamilce, Teluguca, Malayalamca, Seylanca, Tayca, Zuluca, Vietnamca, Filipince, Endonezce, Malayca, Arapça, Çince, Japonca ve Korece.
+**71 dilin hepsi tam:** Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Portekizce, İtalyanca, Felemenkçe, Lehçe, Rusça, Ukraynaca, Azerbaycan Türkçesi, İsveççe, Norveççe, Danca, Fince, Estonca, Çekçe, Slovakça, Macarca, Romence, Hırvatça, Boşnakça, Sırpça, Slovence, Makedonca, Bulgarca, Yunanca, Litvanca, Letonca, Katalanca, Galiçyaca, Afrikanca, Özbekçe, Kazakça, Kırgızca, Farsça, İbranice, Belarusça, İzlandaca, Baskça, Galce, İrlandaca, Svahili, Hintçe, Urduca, Marathi, Nepalce, Gürcüce, Ermenice, Moğolca, Bengalce, Guceratça, Pencapça, Tamilce, Teluguca, Malayalamca, Seylanca, Tayca, Laoca, Kmerce, Amharca, Zuluca, Vietnamca, Filipince, Endonezce, Malayca, Arapça, Çince, Japonca ve Korece.
 
-Öteki 3 dil kısmen çevrildi, kalan yazılar İngilizce görünür. Çevirileri henüz o dili ana dili olarak konuşan biri kontrol etmedi, düzeltme gönderirseniz seviniriz.
+Çevirileri henüz o dili ana dili olarak konuşan biri kontrol etmedi, düzeltme gönderirseniz seviniriz.
 
 ---
 
@@ -99,8 +99,8 @@ Denersen sonucu "Issues" bölümüne yaz. Başkasına paket vermek için: Günce
 
 ## Dil
 
-İlk açılışta bilgisayarın dilini alır. Değiştirmek için: Denetim Masası, Dil. 68 dil tamdır (liste yukarıda).
-Öteki 3 dilde menüler, program adları ve sık görülen yazılar çevrilidir, kalanı İngilizce görünür. Eksikleri tamamlamak için `arayuz/dil/` içindeki dosyaya satır eklemek yeter:
+İlk açılışta bilgisayarın dilini alır. Değiştirmek için: Denetim Masası, Dil. 71 dilin hepsi tamdır (liste yukarıda).
+Bir çeviriyi düzeltmek için `arayuz/dil/` içindeki dosyada o satırı değiştirmek yeter:
 solda Türkçesi, sağda çevirisi durur.
 
 ## Tuşlar (kendi oturumunda)
