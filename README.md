@@ -13,7 +13,7 @@ A brand-new desktop for Linux in the style of Windows 3.1, built from scratch.
 **English** · [Türkçe](OKUBENI.md)
 
 ![License](https://img.shields.io/badge/license-GPL--3.0-000080)
-![Version](https://img.shields.io/badge/version-1.9-008080)
+![Version](https://img.shields.io/badge/version-1.10-008080)
 ![Tested on](https://img.shields.io/badge/tested%20on-Fedora%2045-808080)
 
 ![Time Travel with programs open](resim/programlar-en.png)
@@ -65,9 +65,9 @@ You can even give every program a different one.
 
 ## 71 languages
 
-**Complete in 48 languages:** Turkish, English, German, French, Spanish, Portuguese, Italian, Dutch, Polish, Russian, Ukrainian, Azerbaijani, Swedish, Norwegian, Danish, Finnish, Estonian, Czech, Slovak, Hungarian, Romanian, Croatian, Bosnian, Serbian, Slovenian, Macedonian, Bulgarian, Greek, Lithuanian, Latvian, Catalan, Galician, Afrikaans, Uzbek, Kazakh, Kyrgyz, Persian, Hebrew, Belarusian, Icelandic, Vietnamese, Filipino, Indonesian, Malay, Arabic, Chinese, Japanese and Korean.
+**Complete in 54 languages:** Turkish, English, German, French, Spanish, Portuguese, Italian, Dutch, Polish, Russian, Ukrainian, Azerbaijani, Swedish, Norwegian, Danish, Finnish, Estonian, Czech, Slovak, Hungarian, Romanian, Croatian, Bosnian, Serbian, Slovenian, Macedonian, Bulgarian, Greek, Lithuanian, Latvian, Catalan, Galician, Afrikaans, Uzbek, Kazakh, Kyrgyz, Persian, Hebrew, Belarusian, Icelandic, Basque, Welsh, Irish, Swahili, Hindi, Urdu, Vietnamese, Filipino, Indonesian, Malay, Arabic, Chinese, Japanese and Korean.
 
-The other 23 are partly translated and the rest appears in English. Native speakers have not checked the translations yet, so corrections are welcome.
+The other 17 are partly translated and the rest appears in English. Native speakers have not checked the translations yet, so corrections are welcome.
 
 ---
 
