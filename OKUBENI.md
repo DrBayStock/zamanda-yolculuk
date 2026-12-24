@@ -13,7 +13,7 @@ Linux için Windows 3.1 havasında, sıfırdan yapılmış yeni bir masaüstü.
 [English](README.md) · **Türkçe**
 
 ![Lisans](https://img.shields.io/badge/lisans-GPL--3.0-000080)
-![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.16-008080)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.17-008080)
 ![Denendi](https://img.shields.io/badge/denendi-Fedora%2045-808080)
 
 ![Programlar açıkken Zamanda Yolculuk](resim/programlar-tr.png)
@@ -99,7 +99,7 @@ Denersen sonucu "Issues" bölümüne yaz. Başkasına paket vermek için: Günce
 
 ## Dil
 
-İlk açılışta bilgisayarın dilini alır. Değiştirmek için: Denetim Masası, Dil. 71 dilin hepsi tamdır (liste yukarıda).
+İlk açılışta karşılama ekranı çıkar ve dilini sorar; bilgisayarın dili seçili gelir. Bu ekran bir kez görünür. Sonradan değiştirmek ya da ekranı yeniden görmek için: Denetim Masası, Dil. 71 dilin hepsi tamdır (liste yukarıda).
 Bir çeviriyi düzeltmek için `arayuz/dil/` içindeki dosyada o satırı değiştirmek yeter:
 solda Türkçesi, sağda çevirisi durur.
 
