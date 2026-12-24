@@ -1256,7 +1256,7 @@
 "yatık":"курсіў",
 "altı çizili":"падкрэслены",
 "yazı üstteki düğmelerde.":"на кнопках зверху.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Выявы і табліцы ў меню Уставіць. Тэкст захоўваецца сам, яго можна захаваць і як дакумент Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Выявы і табліцы ў меню «Дадаць». Тэкст захоўваецца сам, яго можна захаваць і як дакумент Word.",
 "Aranan":"Знайсці",
 "Yerine":"Замяніць на",
 "Bulunamadı":"Не знойдзена",

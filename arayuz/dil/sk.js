@@ -1256,7 +1256,7 @@
 "yatık":"kurzíva",
 "altı çizili":"podčiarknuté",
 "yazı üstteki düğmelerde.":"sú na tlačidlách hore.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Obrázky a tabuľky sú v ponuke Vložiť. Text sa ukladá sám, môžete ho uložiť aj ako dokument Wordu.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Obrázky a tabuľky sú v ponuke „Pridať“. Text sa ukladá sám, môžete ho uložiť aj ako dokument Wordu.",
 "Aranan":"Nájsť",
 "Yerine":"Nahradiť za",
 "Bulunamadı":"Nenašlo sa",

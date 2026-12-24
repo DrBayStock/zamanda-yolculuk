@@ -1256,7 +1256,7 @@
 "yatık":"πλάγια",
 "altı çizili":"υπογράμμιση",
 "yazı üstteki düğmelerde.":"βρίσκονται στα κουμπιά επάνω.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Εικόνες και πίνακες υπάρχουν στο μενού Εισαγωγή. Το κείμενο αποθηκεύεται μόνο του, μπορείτε να το αποθηκεύσετε και ως έγγραφο Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Εικόνες και πίνακες υπάρχουν στο μενού «Προσθήκη». Το κείμενο αποθηκεύεται μόνο του, μπορείτε να το αποθηκεύσετε και ως έγγραφο Word.",
 "Aranan":"Εύρεση",
 "Yerine":"Αντικατάσταση με",
 "Bulunamadı":"Δεν βρέθηκε",

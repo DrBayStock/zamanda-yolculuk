@@ -1256,7 +1256,7 @@
 "yatık":"तिरछा",
 "altı çizili":"रेखांकित",
 "yazı üstteki düğmelerde.":"पाठ के बटन ऊपर हैं।",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"चित्र और तालिकाएँ डालें मेनू में हैं। आपका पाठ अपने-आप सहेजा जाता है, और आप उसे Word दस्तावेज़ के रूप में भी सहेज सकते हैं।",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"चित्र और तालिकाएँ “जोड़ें” मेनू में हैं। आपका पाठ अपने-आप सहेजा जाता है, और आप उसे Word दस्तावेज़ के रूप में भी सहेज सकते हैं।",
 "Aranan":"ढूँढें",
 "Yerine":"इससे बदलें",
 "Bulunamadı":"नहीं मिला",

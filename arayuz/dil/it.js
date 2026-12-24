@@ -1256,7 +1256,7 @@
 "yatık":"corsivo",
 "altı çizili":"sottolineato",
 "yazı üstteki düğmelerde.":"sono nei pulsanti qui sopra.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Immagini e tabelle sono nel menu Inserisci. Il testo si salva da solo, puoi salvarlo anche come documento Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Immagini e tabelle sono nel menu «Aggiungi». Il testo si salva da solo, puoi salvarlo anche come documento Word.",
 "Aranan":"Trova",
 "Yerine":"Sostituisci con",
 "Bulunamadı":"Non trovato",

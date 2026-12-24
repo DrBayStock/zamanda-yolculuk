@@ -1256,7 +1256,7 @@
 "yatık":"kursiv",
 "altı çizili":"understruken",
 "yazı üstteki düğmelerde.":"finns på knapparna ovanför.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Bilder och tabeller finns i menyn Infoga. Texten sparas automatiskt, du kan också spara den som Word-dokument.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Bilder och tabeller finns i menyn “Lägg till”. Texten sparas automatiskt, du kan också spara den som Word-dokument.",
 "Aranan":"Sök",
 "Yerine":"Ersätt med",
 "Bulunamadı":"Hittades inte",

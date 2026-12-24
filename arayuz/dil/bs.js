@@ -1256,7 +1256,7 @@
 "yatık":"kurziv",
 "altı çizili":"podcrtano",
 "yazı üstteki düğmelerde.":"nalaze se na dugmadima iznad.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Slike i tabele su u izborniku Umetanje. Tekst se sprema sam, a možete ga spremiti i kao Word dokument.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Slike i tabele su u izborniku „Dodaj“. Tekst se sprema sam, a možete ga spremiti i kao Word dokument.",
 "Aranan":"Pronađi",
 "Yerine":"Zamijeni s",
 "Bulunamadı":"Nije pronađeno",

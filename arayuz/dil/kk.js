@@ -1256,7 +1256,7 @@
 "yatık":"көлбеу",
 "altı çizili":"асты сызылған",
 "yazı üstteki düğmelerde.":"жоғарыдағы түймелерде.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Суреттер мен кестелер Кірістіру мәзірінде. Жазу өзі сақталады, оны Word құжаты ретінде де сақтай аласыз.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Суреттер мен кестелер «Қосу» мәзірінде. Жазу өзі сақталады, оны Word құжаты ретінде де сақтай аласыз.",
 "Aranan":"Табу",
 "Yerine":"Мынаған ауыстыру",
 "Bulunamadı":"Табылмады",

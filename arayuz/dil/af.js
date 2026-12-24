@@ -1256,7 +1256,7 @@
 "yatık":"skuins",
 "altı çizili":"onderstreep",
 "yazı üstteki düğmelerde.":"is op die knoppies bo.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Prente en tabelle is in die kieslys Voeg in. Wat jy skryf stoor vanself, jy kan dit ook as Word-dokument stoor.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Prente en tabelle is in die kieslys “Voeg by”. Wat jy skryf stoor vanself, jy kan dit ook as Word-dokument stoor.",
 "Aranan":"Soek",
 "Yerine":"Vervang met",
 "Bulunamadı":"Nie gevind nie",

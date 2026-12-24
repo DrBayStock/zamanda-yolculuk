@@ -1256,7 +1256,7 @@
 "yatık":"kursiv",
 "altı çizili":"understreget",
 "yazı üstteki düğmelerde.":"findes på knapperne ovenfor.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Billeder og tabeller er i menuen Indsæt. Teksten gemmes af sig selv, og du kan også gemme den som Word-dokument.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Billeder og tabeller er i menuen “Tilføj”. Teksten gemmes af sig selv, og du kan også gemme den som Word-dokument.",
 "Aranan":"Find",
 "Yerine":"Erstat med",
 "Bulunamadı":"Ikke fundet",

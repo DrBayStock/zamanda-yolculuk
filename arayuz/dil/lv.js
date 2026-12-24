@@ -1256,7 +1256,7 @@
 "yatık":"slīpraksts",
 "altı çizili":"pasvītrots",
 "yazı üstteki düğmelerde.":"ir pogās augšā.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Attēli un tabulas ir izvēlnē Ievietot. Teksts saglabājas pats, to var saglabāt arī kā Word dokumentu.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Attēli un tabulas ir izvēlnē “Pievienot”. Teksts saglabājas pats, to var saglabāt arī kā Word dokumentu.",
 "Aranan":"Atrast",
 "Yerine":"Aizstāt ar",
 "Bulunamadı":"Nav atrasts",

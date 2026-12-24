@@ -1256,7 +1256,7 @@
 "yatık":"жантык",
 "altı çizili":"асты сызылган",
 "yazı üstteki düğmelerde.":"жогорудагы баскычтарда.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Сүрөттөр жана таблицалар Коюу менюсунда. Жазганыңыз өзү сакталат, аны Word документи катары да сактай аласыз.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Сүрөттөр жана таблицалар «Кошуу» менюсунда. Жазганыңыз өзү сакталат, аны Word документи катары да сактай аласыз.",
 "Aranan":"Табуу",
 "Yerine":"Буга алмаштыруу",
 "Bulunamadı":"Табылган жок",

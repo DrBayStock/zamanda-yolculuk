@@ -1256,7 +1256,7 @@
 "yatık":"ترچھا",
 "altı çizili":"خط کشیدہ",
 "yazı üstteki düğmelerde.":"متن کے بٹن اوپر ہیں۔",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"تصاویر اور جدول داخل کریں مینو میں ہیں۔ آپ کا متن خود محفوظ ہوتا ہے، اور آپ اسے Word دستاویز کے طور پر بھی محفوظ کر سکتے ہیں۔",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"تصاویر اور جدول “شامل کریں” مینو میں ہیں۔ آپ کا متن خود محفوظ ہوتا ہے، اور آپ اسے Word دستاویز کے طور پر بھی محفوظ کر سکتے ہیں۔",
 "Aranan":"ڈھونڈیں",
 "Yerine":"اس سے بدلیں",
 "Bulunamadı":"نہیں ملا",

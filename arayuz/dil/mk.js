@@ -1256,7 +1256,7 @@
 "yatık":"курсив",
 "altı çizili":"подвлечено",
 "yazı üstteki düğmelerde.":"се на копчињата горе.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Сликите и табелите се во менито „Вметнување“. Текстот се зачувува сам, можете да го зачувате и како документ на Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Сликите и табелите се во менито „Додај“. Текстот се зачувува сам, можете да го зачувате и како документ на Word.",
 "Aranan":"Пребарување",
 "Yerine":"Замена со",
 "Bulunamadı":"Не е најдено",

@@ -1256,7 +1256,7 @@
 "yatık":"pahilig",
 "altı çizili":"may salungguhit",
 "yazı üstteki düğmelerde.":"ay nasa mga button sa itaas.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Nasa menu na Maglagay ang mga larawan at talahanayan. Kusang nase-save ang isinusulat mo, puwede mo rin itong i-save bilang Word document.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Nasa menu na “Magdagdag” ang mga larawan at talahanayan. Kusang nase-save ang isinusulat mo, puwede mo rin itong i-save bilang Word document.",
 "Aranan":"Hanapin",
 "Yerine":"Palitan ng",
 "Bulunamadı":"Hindi nahanap",

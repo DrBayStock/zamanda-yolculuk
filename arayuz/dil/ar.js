@@ -1256,7 +1256,7 @@
 "yatık":"مائل",
 "altı çizili":"تحته خط",
 "yazı üstteki düğmelerde.":"موجودة على الأزرار أعلاه.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"الصور والجداول في قائمة إدراج. يُحفظ نصك وحده، ويمكنك حفظه كمستند Word أيضًا.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"الصور والجداول في قائمة “إضافة”. يُحفظ نصك وحده، ويمكنك حفظه كمستند Word أيضًا.",
 "Aranan":"بحث",
 "Yerine":"استبدال بـ",
 "Bulunamadı":"غير موجود",

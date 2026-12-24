@@ -1256,7 +1256,7 @@
 "yatık":"cursiva",
 "altı çizili":"subliñado",
 "yazı üstteki düğmelerde.":"están nos botóns de arriba.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"As imaxes e as táboas están no menú Inserir. O texto gárdase só, e tamén podes gardalo como documento de Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"As imaxes e as táboas están no menú «Engadir». O texto gárdase só, e tamén podes gardalo como documento de Word.",
 "Aranan":"Buscar",
 "Yerine":"Substituír por",
 "Bulunamadı":"Non se atopou",

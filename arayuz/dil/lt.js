@@ -1256,7 +1256,7 @@
 "yatık":"kursyvas",
 "altı çizili":"pabraukta",
 "yazı üstteki düğmelerde.":"yra viršuje esančiuose mygtukuose.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Paveikslėliai ir lentelės yra meniu Įterpti. Tekstas įrašomas savaime, galite jį įrašyti ir kaip „Word“ dokumentą.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Paveikslėliai ir lentelės yra meniu „Pridėti“. Tekstas įrašomas savaime, galite jį įrašyti ir kaip „Word“ dokumentą.",
 "Aranan":"Rasti",
 "Yerine":"Pakeisti į",
 "Bulunamadı":"Nerasta",

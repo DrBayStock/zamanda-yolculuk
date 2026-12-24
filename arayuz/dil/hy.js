@@ -1256,7 +1256,7 @@
 "yatık":"շեղ",
 "altı çizili":"ընդգծված",
 "yazı üstteki düğmelerde.":"տեքստի կոճակները վերևում են։",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Նկարներն ու աղյուսակները «Զետեղել» ընտրացանկում են։ Տեքստն ինքն իրեն պահվում է, կարող եք նաև պահել որպես Word փաստաթուղթ։",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Նկարներն ու աղյուսակները «Ավելացնել» ընտրացանկում են։ Տեքստն ինքն իրեն պահվում է, կարող եք նաև պահել որպես Word փաստաթուղթ։",
 "Aranan":"Գտնել",
 "Yerine":"Փոխարինել սրանով",
 "Bulunamadı":"Չգտնվեց",

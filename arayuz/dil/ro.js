@@ -1256,7 +1256,7 @@
 "yatık":"cursiv",
 "altı çizili":"subliniat",
 "yazı üstteki düğmelerde.":"sunt pe butoanele de mai sus.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Imaginile și tabelele sunt în meniul Inserare. Textul se salvează singur, îl puteți salva și ca document Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Imaginile și tabelele sunt în meniul „Adaugă”. Textul se salvează singur, îl puteți salva și ca document Word.",
 "Aranan":"Găsește",
 "Yerine":"Înlocuiește cu",
 "Bulunamadı":"Negăsit",

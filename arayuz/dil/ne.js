@@ -1256,7 +1256,7 @@
 "yatık":"ढल्केको",
 "altı çizili":"रेखाङ्कित",
 "yazı üstteki düğmelerde.":"पाठका बटन माथि छन्।",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"तस्बिर र तालिका घुसाउनुहोस् मेनुमा छन्। तपाईंको पाठ आफैँ सुरक्षित हुन्छ, Word कागजातका रूपमा पनि सुरक्षित गर्न सकिन्छ।",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"तस्बिर र तालिका “थप्नुहोस्” मेनुमा छन्। तपाईंको पाठ आफैँ सुरक्षित हुन्छ, Word कागजातका रूपमा पनि सुरक्षित गर्न सकिन्छ।",
 "Aranan":"पत्ता लगाउनुहोस्",
 "Yerine":"यसले बदल्नुहोस्",
 "Bulunamadı":"फेला परेन",

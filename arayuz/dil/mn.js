@@ -1256,7 +1256,7 @@
 "yatık":"налуу",
 "altı çizili":"доогуур зураастай",
 "yazı üstteki düğmelerde.":"бичвэрийн товчнууд дээр байна.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Зураг, хүснэгт Оруулах цэсэнд байна. Бичвэр тань өөрөө хадгалагдах ба Word баримт болгон хадгалж ч болно.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Зураг, хүснэгт “Нэмэх” цэсэнд байна. Бичвэр тань өөрөө хадгалагдах ба Word баримт болгон хадгалж ч болно.",
 "Aranan":"Олох",
 "Yerine":"Үүгээр солих",
 "Bulunamadı":"Олдсонгүй",

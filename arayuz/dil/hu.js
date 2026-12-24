@@ -1256,7 +1256,7 @@
 "yatık":"dőlt",
 "altı çizili":"aláhúzott",
 "yazı üstteki düğmelerde.":"a fenti gombokon található.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"A képek és táblázatok a Beszúrás menüben vannak. A szöveg magától mentődik, Word-dokumentumként is mentheti.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"A képek és táblázatok a „Hozzáadás” menüben vannak. A szöveg magától mentődik, Word-dokumentumként is mentheti.",
 "Aranan":"Keresés",
 "Yerine":"Csere erre",
 "Bulunamadı":"Nem található",

@@ -1256,7 +1256,7 @@
 "yatık":"کج",
 "altı çizili":"زیرخط‌دار",
 "yazı üstteki düğmelerde.":"در دکمه‌های بالا هستند.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"تصویر و جدول در منوی درج است. نوشته خودش ذخیره می‌شود، می‌توانید آن را به‌شکل سند Word هم ذخیره کنید.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"تصویر و جدول در منوی “افزودن” است. نوشته خودش ذخیره می‌شود، می‌توانید آن را به‌شکل سند Word هم ذخیره کنید.",
 "Aranan":"یافتن",
 "Yerine":"جایگزینی با",
 "Bulunamadı":"پیدا نشد",

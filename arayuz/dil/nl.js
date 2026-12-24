@@ -1256,7 +1256,7 @@
 "yatık":"cursief",
 "altı çizili":"onderstreept",
 "yazı üstteki düğmelerde.":"staan op de knoppen hierboven.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Afbeeldingen en tabellen staan in het menu Invoegen. Je tekst wordt vanzelf opgeslagen, je kunt hem ook als Word-document opslaan.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Afbeeldingen en tabellen staan in het menu “Toevoegen”. Je tekst wordt vanzelf opgeslagen, je kunt hem ook als Word-document opslaan.",
 "Aranan":"Zoeken",
 "Yerine":"Vervangen door",
 "Bulunamadı":"Niet gevonden",

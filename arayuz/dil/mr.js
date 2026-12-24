@@ -1256,7 +1256,7 @@
 "yatık":"तिरपा",
 "altı çizili":"अधोरेखित",
 "yazı üstteki düğmelerde.":"मजकुराची बटणे वर आहेत.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"चित्रे आणि तक्ते घाला मेनूमध्ये आहेत. तुमचा मजकूर आपोआप जतन होतो, आणि तो Word दस्तऐवज म्हणूनही जतन करता येतो.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"चित्रे आणि तक्ते “जोडा” मेनूमध्ये आहेत. तुमचा मजकूर आपोआप जतन होतो, आणि तो Word दस्तऐवज म्हणूनही जतन करता येतो.",
 "Aranan":"शोधा",
 "Yerine":"याने बदला",
 "Bulunamadı":"सापडले नाही",

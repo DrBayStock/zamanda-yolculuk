@@ -1256,7 +1256,7 @@
 "yatık":"nghiêng",
 "altı çizili":"gạch chân",
 "yazı üstteki düğmelerde.":"nằm ở các nút phía trên.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Ảnh và bảng nằm trong menu Chèn. Bài viết tự lưu, bạn cũng có thể lưu thành tài liệu Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Ảnh và bảng nằm trong menu “Thêm”. Bài viết tự lưu, bạn cũng có thể lưu thành tài liệu Word.",
 "Aranan":"Tìm",
 "Yerine":"Thay bằng",
 "Bulunamadı":"Không tìm thấy",

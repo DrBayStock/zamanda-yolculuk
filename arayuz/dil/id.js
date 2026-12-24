@@ -1256,7 +1256,7 @@
 "yatık":"miring",
 "altı çizili":"garis bawah",
 "yazı üstteki düğmelerde.":"ada di tombol di atas.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Gambar dan tabel ada di menu Sisipkan. Tulisan tersimpan sendiri, bisa juga disimpan sebagai dokumen Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Gambar dan tabel ada di menu “Tambah”. Tulisan tersimpan sendiri, bisa juga disimpan sebagai dokumen Word.",
 "Aranan":"Cari",
 "Yerine":"Ganti dengan",
 "Bulunamadı":"Tidak ditemukan",

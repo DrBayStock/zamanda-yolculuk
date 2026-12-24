@@ -1256,7 +1256,7 @@
 "yatık":"курсив",
 "altı çizili":"подчёркнутый",
 "yazı üstteki düğmelerde.":"есть на кнопках выше.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Изображения и таблицы находятся в меню «Вставка». Текст сохраняется сам, его можно сохранить и как документ Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Изображения и таблицы находятся в меню «Добавить». Текст сохраняется сам, его можно сохранить и как документ Word.",
 "Aranan":"Найти",
 "Yerine":"Заменить на",
 "Bulunamadı":"Не найдено",

@@ -1256,7 +1256,7 @@
 "yatık":"cursiva",
 "altı çizili":"subratllat",
 "yazı üstteki düğmelerde.":"són als botons de dalt.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Les imatges i les taules són al menú Insereix. El text es desa sol, i també el podeu desar com a document de Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Les imatges i les taules són al menú «Afegeix». El text es desa sol, i també el podeu desar com a document de Word.",
 "Aranan":"Cerca",
 "Yerine":"Reemplaça per",
 "Bulunamadı":"No s'ha trobat",

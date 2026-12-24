@@ -1256,7 +1256,7 @@
 "yatık":"italig",
 "altı çizili":"wedi'i danlinellu",
 "yazı üstteki düğmelerde.":"mae'r rhain ar y botymau uchod.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Mae lluniau a thablau yn y ddewislen Mewnosod. Mae eich testun yn cadw ei hun, a gallwch hefyd ei gadw fel dogfen Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Mae lluniau a thablau yn y ddewislen “Ychwanegu”. Mae eich testun yn cadw ei hun, a gallwch hefyd ei gadw fel dogfen Word.",
 "Aranan":"Canfod",
 "Yerine":"Disodli â",
 "Bulunamadı":"Heb ei ganfod",

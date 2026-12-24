@@ -1256,7 +1256,7 @@
 "yatık":"დახრილი",
 "altı çizili":"ხაზგასმული",
 "yazı üstteki düğmelerde.":"ტექსტის ღილაკები ზემოთაა.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"სურათები და ცხრილები მენიუში „ჩასმა“ არის. ტექსტი თავისით ინახება, მისი Word-ის დოკუმენტად შენახვაც შეგიძლიათ.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"სურათები და ცხრილები მენიუში „დამატება“ არის. ტექსტი თავისით ინახება, მისი Word-ის დოკუმენტად შენახვაც შეგიძლიათ.",
 "Aranan":"პოვნა",
 "Yerine":"ჩანაცვლება ამით",
 "Bulunamadı":"ვერ მოიძებნა",

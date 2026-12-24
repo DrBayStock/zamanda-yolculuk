@@ -1256,7 +1256,7 @@
 "yatık":"기울임",
 "altı çizili":"밑줄",
 "yazı üstteki düğmelerde.":"은 위 단추에 있습니다.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"그림과 표는 삽입 메뉴에 있습니다. 글은 저절로 저장되며 Word 문서로도 저장할 수 있습니다.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"그림과 표는 “추가” 메뉴에 있습니다. 글은 저절로 저장되며 Word 문서로도 저장할 수 있습니다.",
 "Aranan":"찾기",
 "Yerine":"바꿀 내용",
 "Bulunamadı":"찾지 못함",

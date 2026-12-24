@@ -1256,7 +1256,7 @@
 "yatık":"斜体",
 "altı çizili":"下線",
 "yazı üstteki düğmelerde.":"は上のボタンにあります。",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"画像と表は「挿入」メニューにあります。文章は自動で保存され、Word 文書としても保存できます。",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"画像と表は「追加」メニューにあります。文章は自動で保存され、Word 文書としても保存できます。",
 "Aranan":"検索",
 "Yerine":"置換後",
 "Bulunamadı":"見つかりません",

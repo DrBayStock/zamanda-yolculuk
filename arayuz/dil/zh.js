@@ -1256,7 +1256,7 @@
 "yatık":"斜体",
 "altı çizili":"下划线",
 "yazı üstteki düğmelerde.":"都在上面的按钮里。",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"图片和表格在“插入”菜单中。文字会自动保存，也可以保存为 Word 文档。",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"图片和表格在“添加”菜单中。文字会自动保存，也可以保存为 Word 文档。",
 "Aranan":"查找",
 "Yerine":"替换为",
 "Bulunamadı":"没有找到",

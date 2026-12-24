@@ -1295,7 +1295,7 @@
 "yatık":"italic",
 "altı çizili":"underlined",
 "yazı üstteki düğmelerde.":"text is on the buttons above.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Pictures and tables are in the Insert menu. Your text saves itself, and you can also save it as a Word document.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Pictures and tables are in the Add menu. Your text saves itself, and you can also save it as a Word document.",
 "Aranan":"Find",
 "Yerine":"Replace with",
 "Bulunamadı":"Not found",

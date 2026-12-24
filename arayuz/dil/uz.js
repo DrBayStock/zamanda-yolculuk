@@ -1256,7 +1256,7 @@
 "yatık":"qiya",
 "altı çizili":"tagiga chizilgan",
 "yazı üstteki düğmelerde.":"yuqoridagi tugmalarda.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Rasm va jadvallar Qoʻyish menyusida. Yozuv oʻzi saqlanadi, uni Word hujjati qilib ham saqlashingiz mumkin.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Rasm va jadvallar «Qoʻshish» menyusida. Yozuv oʻzi saqlanadi, uni Word hujjati qilib ham saqlashingiz mumkin.",
 "Aranan":"Topish",
 "Yerine":"Bunga almashtirish",
 "Bulunamadı":"Topilmadi",

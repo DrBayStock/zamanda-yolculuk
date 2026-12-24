@@ -1256,7 +1256,7 @@
 "yatık":"kursywa",
 "altı çizili":"podkreślony",
 "yazı üstteki düğmelerde.":"są na przyciskach powyżej.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Obrazy i tabele są w menu Wstaw. Tekst zapisuje się sam, możesz też zapisać go jako dokument Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Obrazy i tabele są w menu „Dodaj”. Tekst zapisuje się sam, możesz też zapisać go jako dokument Word.",
 "Aranan":"Znajdź",
 "Yerine":"Zamień na",
 "Bulunamadı":"Nie znaleziono",

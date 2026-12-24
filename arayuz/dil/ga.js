@@ -1256,7 +1256,7 @@
 "yatık":"iodálach",
 "altı çizili":"líne faoi",
 "yazı üstteki düğmelerde.":"tá siad ar na cnaipí thuas.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Tá pictiúir agus táblaí sa roghchlár Ionsáigh. Sábhálann do théacs é féin, agus is féidir é a shábháil mar cháipéis Word freisin.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Tá pictiúir agus táblaí sa roghchlár “Cuir leis”. Sábhálann do théacs é féin, agus is féidir é a shábháil mar cháipéis Word freisin.",
 "Aranan":"Aimsigh",
 "Yerine":"Ionadaigh le",
 "Bulunamadı":"Níor aimsíodh",

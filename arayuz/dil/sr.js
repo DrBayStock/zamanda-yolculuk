@@ -1256,7 +1256,7 @@
 "yatık":"курзив",
 "altı çizili":"подцртано",
 "yazı üstteki düğmelerde.":"налазе се на дугмадима изнад.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Слике и табеле су у менију Уметање. Текст се чува сам, а можете да га сачувате и као Word документ.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Слике и табеле су у менију “Додај”. Текст се чува сам, а можете да га сачувате и као Word документ.",
 "Aranan":"Пронађи",
 "Yerine":"Замени са",
 "Bulunamadı":"Није пронађено",

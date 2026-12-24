@@ -1256,7 +1256,7 @@
 "yatık":"kursiv",
 "altı çizili":"unterstrichen",
 "yazı üstteki düğmelerde.":"findest du bei den Knöpfen oben.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Bilder und Tabellen sind im Menü Einfügen. Dein Text wird von selbst gespeichert, du kannst ihn auch als Word-Dokument speichern.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Bilder und Tabellen sind im Menü „Hinzufügen“. Dein Text wird von selbst gespeichert, du kannst ihn auch als Word-Dokument speichern.",
 "Aranan":"Suchen",
 "Yerine":"Ersetzen durch",
 "Bulunamadı":"Nicht gefunden",

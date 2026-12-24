@@ -1256,7 +1256,7 @@
 "yatık":"ležeče",
 "altı çizili":"podčrtano",
 "yazı üstteki düğmelerde.":"so na gumbih zgoraj.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Slike in tabele so v meniju Vstavi. Besedilo se shranjuje samo, shranite ga lahko tudi kot dokument Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Slike in tabele so v meniju „Dodaj“. Besedilo se shranjuje samo, shranite ga lahko tudi kot dokument Word.",
 "Aranan":"Najdi",
 "Yerine":"Zamenjaj z",
 "Bulunamadı":"Ni najdeno",

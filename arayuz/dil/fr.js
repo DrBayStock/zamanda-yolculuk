@@ -1256,7 +1256,7 @@
 "yatık":"italique",
 "altı çizili":"souligné",
 "yazı üstteki düğmelerde.":"se trouvent sur les boutons ci-dessus.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Images et tableaux sont dans le menu Insertion. Votre texte s'enregistre tout seul, vous pouvez aussi l'enregistrer en document Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Images et tableaux sont dans le menu « Ajouter ». Votre texte s'enregistre tout seul, vous pouvez aussi l'enregistrer en document Word.",
 "Aranan":"Rechercher",
 "Yerine":"Remplacer par",
 "Bulunamadı":"Introuvable",

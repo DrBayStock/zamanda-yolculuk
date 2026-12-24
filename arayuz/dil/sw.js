@@ -1256,7 +1256,7 @@
 "yatık":"mlazo",
 "altı çizili":"kupigiwa mstari",
 "yazı üstteki düğmelerde.":"viko kwenye vitufe vilivyo juu.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Picha na majedwali yako kwenye menyu ya Chomeka. Maandishi yako hujihifadhi yenyewe, na unaweza pia kuyahifadhi kama hati ya Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Picha na majedwali yako kwenye menyu ya “Ongeza”. Maandishi yako hujihifadhi yenyewe, na unaweza pia kuyahifadhi kama hati ya Word.",
 "Aranan":"Tafuta",
 "Yerine":"Badilisha na",
 "Bulunamadı":"Haikupatikana",

@@ -1256,7 +1256,7 @@
 "yatık":"etzana",
 "altı çizili":"azpimarratua",
 "yazı üstteki düğmelerde.":"goiko botoietan daude.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Irudiak eta taulak Txertatu menuan daude. Testua bera bakarrik gordetzen da, eta Word dokumentu gisa ere gorde dezakezu.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Irudiak eta taulak “Gehitu” menuan daude. Testua bera bakarrik gordetzen da, eta Word dokumentu gisa ere gorde dezakezu.",
 "Aranan":"Bilatu",
 "Yerine":"Ordeztu honekin",
 "Bulunamadı":"Ez da aurkitu",

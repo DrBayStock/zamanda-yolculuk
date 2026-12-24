@@ -1256,7 +1256,7 @@
 "yatık":"condong",
 "altı çizili":"garis bawah",
 "yazı üstteki düğmelerde.":"ada pada butang di atas.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Gambar dan jadual ada di menu Sisipkan. Tulisan disimpan sendiri, boleh juga disimpan sebagai dokumen Word.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Gambar dan jadual ada di menu “Tambah”. Tulisan disimpan sendiri, boleh juga disimpan sebagai dokumen Word.",
 "Aranan":"Cari",
 "Yerine":"Gantikan dengan",
 "Bulunamadı":"Tidak ditemui",

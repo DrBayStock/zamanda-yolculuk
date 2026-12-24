@@ -1256,7 +1256,7 @@
 "yatık":"skáletrað",
 "altı çizili":"undirstrikað",
 "yazı üstteki düğmelerde.":"eru á hnöppunum efst.",
-"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Myndir og töflur eru í valmyndinni Setja inn. Textinn vistast sjálfkrafa og þú getur líka vistað hann sem Word-skjal.",
+"Resim ve tablo Ekle menüsünde. Yazdıkların kendiliğinden kaydolur, istersen Word belgesi olarak da kaydedersin.":"Myndir og töflur eru í valmyndinni „Bæta við“. Textinn vistast sjálfkrafa og þú getur líka vistað hann sem Word-skjal.",
 "Aranan":"Finna",
 "Yerine":"Skipta út fyrir",
 "Bulunamadı":"Fannst ekki",
