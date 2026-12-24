@@ -56,7 +56,7 @@ import sistem
 import ucbirim
 import yeni
 
-SURUM = "1.10.0"
+SURUM = "1.11.0"
 ACILIS = secrets.token_hex(8)  # her açılışta değişir: "Seçimimi hatırla" kapatınca unutulsun
 BASLIK = "Zamanda Yolculuk (Time Travel)"
 OTURUM = "--oturum" in sys.argv[1:]
